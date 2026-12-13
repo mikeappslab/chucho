@@ -1,0 +1,37 @@
+# Chucho
+
+> Chucho is a free iPhone app for learning practical Castellano (Spain Spanish). It teaches street slang, everyday verbs, real-life situations and short practice games. There is no account, no ads and no analytics; progress stays on the phone.
+
+- Platform: iPhone (App Store) — product URL: YOUR_APP_STORE_URL
+- Price: Completely free. No ads, no subscription, no in-app purchases
+- UI language: English
+- Content language: Spain Spanish (Castellano) — not Latin American Spanish
+- Bundle ID: app.lovable.streetspanish
+- Developer: Michal Trunek (independent developer), mikeappslab@gmail.com
+- Last updated: 2026-12-13
+
+## Features
+
+- Explore slang and colloquial expressions from Spain, browsable by letter
+- Most-used Spain Spanish verbs with native examples and tense timelines
+- Grammar guides (ser vs estar, subjunctive, and more) with practical examples
+- Real-life situations (order coffee, make plans, handle emergencies)
+- Flashcards with spaced repetition for phrases and vocab
+- Games: Lightning Match, Grammar duel (por/para, ser/estar, subjunctive), Verb Switch, Decode the street, ¿Qué dices? listening, Situations Sprint
+- Grow Chucho: play-day progression that unlocks more games
+- Offline-first: content, cards and progress work without a connection
+- Bundled pronunciation audio (no extra system voices required)
+
+## Privacy
+
+- No sign-up or login
+- No analytics, advertising, tracking or crash reporting
+- Learning progress and preferences stay on the device
+- The developer runs no servers that receive user data
+
+## Pages
+
+- [Chucho home](https://mikeappslab.github.io/chucho/): what the app does, features and FAQ
+- [Support](https://mikeappslab.github.io/chucho/support/): contact and help
+- [Privacy Policy](https://mikeappslab.github.io/chucho/privacy/)
+- [Terms of Use](https://mikeappslab.github.io/chucho/terms/)
