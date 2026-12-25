@@ -222,7 +222,6 @@ a {
 
 .links a:focus-visible,
 .back:focus-visible,
-.cta:focus-visible,
 footer a:focus-visible {
   outline: 3px solid color-mix(in srgb, var(--primary) 42%, transparent);
   outline-offset: -3px;
@@ -286,25 +285,8 @@ footer a {
   font-size: 17px;
 }
 
-.cta {
-  display: inline-block;
-  margin-top: 22px;
-  padding: 12px 22px;
-  border-radius: 999px;
-  background: var(--primary);
-  color: #fff8ed;
-  font-size: 15px;
-  font-weight: 650;
-  text-decoration: none;
-  box-shadow: 0 10px 24px rgba(200, 61, 43, 0.28);
-}
-
-.cta:hover {
-  filter: brightness(1.05);
-}
-
 .site-header .meta-line {
-  margin-top: 10px;
+  margin-top: 16px;
   font-size: 13px;
 }
 
@@ -421,11 +403,6 @@ blockquote footer {
 
   .site-header img {
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.34);
-  }
-
-  .cta {
-    color: #1a1714;
-    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
   }
 }
 
