@@ -1,12 +1,12 @@
-# Chucho
+# Mimigo
 
-> Chucho is a free iPhone app for learning practical Castellano (Spain Spanish). It teaches street slang, everyday verbs, real-life situations and short practice games. There is no account, no ads and no analytics; progress stays on the phone.
+> Mimigo is a free iPhone app for learning practical Castellano (Spain Spanish). It teaches street slang, everyday verbs, real-life situations and short practice games. There is no account, no ads and no analytics; progress stays on the phone.
 
 - Platform: iPhone (App Store) — product URL: YOUR_APP_STORE_URL
 - Price: Completely free. No ads, no subscription, no in-app purchases
 - UI language: English
 - Content language: Spain Spanish (Castellano) — not Latin American Spanish
-- Bundle ID: app.lovable.streetspanish
+- Bundle ID: com.mikeappslab.chucho
 - Developer: Michal Trunek (independent developer), mikeappslab@gmail.com
 - Last updated: 2026-12-13
 
@@ -18,7 +18,7 @@
 - Real-life situations (order coffee, make plans, handle emergencies)
 - Flashcards with spaced repetition for phrases and vocab
 - Games: Lightning Match, Grammar duel (por/para, ser/estar, subjunctive), Verb Switch, Decode the street, ¿Qué dices? listening, Situations Sprint
-- Grow Chucho: play-day progression that unlocks more games
+- Grow Mimi: practice XP (weighted by game and difficulty) advances the mascot; all games stay unlocked
 - Offline-first: content, cards and progress work without a connection
 - Bundled pronunciation audio (no extra system voices required)
 
@@ -31,7 +31,7 @@
 
 ## Pages
 
-- [Chucho home](https://mikeappslab.github.io/chucho/): what the app does, features and FAQ
-- [Support](https://mikeappslab.github.io/chucho/support/): contact and help
-- [Privacy Policy](https://mikeappslab.github.io/chucho/privacy/)
-- [Terms of Use](https://mikeappslab.github.io/chucho/terms/)
+- [Mimigo home](https://mikeappslab.github.io/mimigo/): what the app does, features and FAQ
+- [Support](https://mikeappslab.github.io/mimigo/support/): contact and help
+- [Privacy Policy](https://mikeappslab.github.io/mimigo/privacy/)
+- [Terms of Use](https://mikeappslab.github.io/mimigo/terms/)

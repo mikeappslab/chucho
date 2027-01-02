@@ -1,8 +1,8 @@
 # Crawlers only read robots.txt at the domain root. While the site lives at
-# mikeappslab.github.io/chucho/, copy this file to the root of a
+# mikeappslab.github.io/mimigo/, copy this file to the root of a
 # "mikeappslab.github.io" repository (or a custom domain) for it to apply.
 
-# Search and AI answer engines: allowed so Chucho can be found and cited.
+# Search and AI answer engines: allowed so Mimigo can be found and cited.
 User-agent: Googlebot
 User-agent: Bingbot
 User-agent: OAI-SearchBot
@@ -23,4 +23,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://mikeappslab.github.io/chucho/sitemap.xml
+Sitemap: https://mikeappslab.github.io/mimigo/sitemap.xml
